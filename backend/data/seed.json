@@ -1,0 +1,582 @@
+{
+  "books": [
+    {
+      "book_id": 1,
+      "title": "Learn PL/SQL",
+      "author": "A. Author",
+      "price": 499,
+      "quantity": 19,
+      "category": "History"
+    },
+    {
+      "book_id": 2,
+      "title": "Modern Web Dev",
+      "author": "B. Coder",
+      "price": 699,
+      "quantity": 15,
+      "category": "Geography"
+    },
+    {
+      "book_id": 3,
+      "title": "A Great Novel",
+      "author": "Famous Writer",
+      "price": 299,
+      "quantity": 50,
+      "category": "Science"
+    },
+    {
+      "book_id": 4,
+      "title": "Sample Book 1",
+      "author": "Author 1",
+      "price": 300,
+      "quantity": 24,
+      "image": "sample1.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 5,
+      "title": "Sample Book 2",
+      "author": "Author 2",
+      "price": 320,
+      "quantity": 25,
+      "image": "sample2.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 6,
+      "title": "Sample Book 3",
+      "author": "Author 3",
+      "price": 340,
+      "quantity": 25,
+      "image": "sample3.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 7,
+      "title": "Sample Book 4",
+      "author": "Author 4",
+      "price": 360,
+      "quantity": 25,
+      "image": "sample4.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 8,
+      "title": "Sample Book 5",
+      "author": "Author 5",
+      "price": 380,
+      "quantity": 25,
+      "image": "sample5.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 9,
+      "title": "Sample Book 6",
+      "author": "Author 6",
+      "price": 400,
+      "quantity": 25,
+      "image": "sample6.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 10,
+      "title": "Sample Book 7",
+      "author": "Author 7",
+      "price": 420,
+      "quantity": 25,
+      "image": "sample7.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 11,
+      "title": "Sample Book 8",
+      "author": "Author 8",
+      "price": 440,
+      "quantity": 25,
+      "image": "sample8.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 12,
+      "title": "Sample Book 9",
+      "author": "Author 9",
+      "price": 460,
+      "quantity": 25,
+      "image": "sample9.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 13,
+      "title": "Sample Book 10",
+      "author": "Author 10",
+      "price": 480,
+      "quantity": 25,
+      "image": "sample10.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 14,
+      "title": "Sample Book 14",
+      "author": "Author B 66",
+      "price": 252,
+      "quantity": 31,
+      "image": "book14.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 15,
+      "title": "Sample Book 15",
+      "author": "Author F 17",
+      "price": 252,
+      "quantity": 70,
+      "image": "book15.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 16,
+      "title": "Sample Book 16",
+      "author": "Author A 21",
+      "price": 224,
+      "quantity": 92,
+      "image": "book16.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 17,
+      "title": "Sample Book 17",
+      "author": "Author B 20",
+      "price": 231,
+      "quantity": 50,
+      "image": "book17.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 18,
+      "title": "Sample Book 18",
+      "author": "Author G 66",
+      "price": 297,
+      "quantity": 87,
+      "image": "book18.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 19,
+      "title": "Sample Book 19",
+      "author": "Author E 1",
+      "price": 252,
+      "quantity": 42,
+      "image": "book19.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 20,
+      "title": "Sample Book 20",
+      "author": "Author G 87",
+      "price": 310,
+      "quantity": 53,
+      "image": "book20.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 21,
+      "title": "Sample Book 21",
+      "author": "Author E 34",
+      "price": 367,
+      "quantity": 33,
+      "image": "book21.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 22,
+      "title": "Sample Book 22",
+      "author": "Author A 39",
+      "price": 348,
+      "quantity": 22,
+      "image": "book22.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 23,
+      "title": "Sample Book 23",
+      "author": "Author E 52",
+      "price": 368,
+      "quantity": 73,
+      "image": "book23.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 24,
+      "title": "Sample Book 24",
+      "author": "Author E 46",
+      "price": 395,
+      "quantity": 59,
+      "image": "book24.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 25,
+      "title": "Sample Book 25",
+      "author": "Author A 13",
+      "price": 386,
+      "quantity": 20,
+      "image": "book25.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 26,
+      "title": "Sample Book 26",
+      "author": "Author C 48",
+      "price": 413,
+      "quantity": 79,
+      "image": "book26.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 27,
+      "title": "Sample Book 27",
+      "author": "Author B 66",
+      "price": 427,
+      "quantity": 52,
+      "image": "book27.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 28,
+      "title": "Sample Book 28",
+      "author": "Author E 5",
+      "price": 376,
+      "quantity": 16,
+      "image": "book28.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 29,
+      "title": "Sample Book 29",
+      "author": "Author C 6",
+      "price": 386,
+      "quantity": 19,
+      "image": "book29.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 30,
+      "title": "Sample Book 30",
+      "author": "Author G 55",
+      "price": 437,
+      "quantity": 79,
+      "image": "book30.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 31,
+      "title": "Sample Book 31",
+      "author": "Author F 29",
+      "price": 376,
+      "quantity": 79,
+      "image": "book31.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 32,
+      "title": "Sample Book 32",
+      "author": "Author F 3",
+      "price": 412,
+      "quantity": 52,
+      "image": "book32.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 33,
+      "title": "Sample Book 33",
+      "author": "Author A 35",
+      "price": 435,
+      "quantity": 36,
+      "image": "book33.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 34,
+      "title": "Sample Book 34",
+      "author": "Author A 94",
+      "price": 402,
+      "quantity": 91,
+      "image": "book34.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 35,
+      "title": "Sample Book 35",
+      "author": "Author F 9",
+      "price": 460,
+      "quantity": 96,
+      "image": "book35.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 36,
+      "title": "Sample Book 36",
+      "author": "Author D 71",
+      "price": 467,
+      "quantity": 84,
+      "image": "book36.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 37,
+      "title": "Sample Book 37",
+      "author": "Author G 21",
+      "price": 475,
+      "quantity": 39,
+      "image": "book37.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 38,
+      "title": "Sample Book 38",
+      "author": "Author B 22",
+      "price": 465,
+      "quantity": 60,
+      "image": "book38.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 39,
+      "title": "Sample Book 39",
+      "author": "Author F 41",
+      "price": 517,
+      "quantity": 100,
+      "image": "book39.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 40,
+      "title": "Sample Book 40",
+      "author": "Author B 78",
+      "price": 466,
+      "quantity": 95,
+      "image": "book40.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 41,
+      "title": "Sample Book 41",
+      "author": "Author F 89",
+      "price": 487,
+      "quantity": 61,
+      "image": "book41.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 42,
+      "title": "Sample Book 42",
+      "author": "Author C 69",
+      "price": 553,
+      "quantity": 56,
+      "image": "book42.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 43,
+      "title": "Sample Book 43",
+      "author": "Author G 94",
+      "price": 579,
+      "quantity": 88,
+      "image": "book43.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 44,
+      "title": "Sample Book 44",
+      "author": "Author C 33",
+      "price": 591,
+      "quantity": 90,
+      "image": "book44.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 45,
+      "title": "Sample Book 45",
+      "author": "Author C 93",
+      "price": 590,
+      "quantity": 12,
+      "image": "book45.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 46,
+      "title": "Sample Book 46",
+      "author": "Author G 51",
+      "price": 532,
+      "quantity": 15,
+      "image": "book46.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 47,
+      "title": "Sample Book 47",
+      "author": "Author A 56",
+      "price": 601,
+      "quantity": 67,
+      "image": "book47.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 48,
+      "title": "Sample Book 48",
+      "author": "Author C 28",
+      "price": 582,
+      "quantity": 32,
+      "image": "book48.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 49,
+      "title": "Sample Book 49",
+      "author": "Author C 38",
+      "price": 639,
+      "quantity": 70,
+      "image": "book49.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 50,
+      "title": "Sample Book 50",
+      "author": "Author F 32",
+      "price": 637,
+      "quantity": 100,
+      "image": "book50.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 51,
+      "title": "Sample Book 51",
+      "author": "Author D 18",
+      "price": 634,
+      "quantity": 95,
+      "image": "book51.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 52,
+      "title": "Sample Book 52",
+      "author": "Author D 53",
+      "price": 610,
+      "quantity": 69,
+      "image": "book52.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 53,
+      "title": "Sample Book 53",
+      "author": "Author G 45",
+      "price": 648,
+      "quantity": 94,
+      "image": "book53.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 54,
+      "title": "Sample Book 54",
+      "author": "Author C 80",
+      "price": 603,
+      "quantity": 98,
+      "image": "book54.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 55,
+      "title": "Sample Book 55",
+      "author": "Author D 31",
+      "price": 615,
+      "quantity": 41,
+      "image": "book55.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 56,
+      "title": "Sample Book 56",
+      "author": "Author D 15",
+      "price": 674,
+      "quantity": 86,
+      "image": "book56.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 57,
+      "title": "Sample Book 57",
+      "author": "Author C 56",
+      "price": 703,
+      "quantity": 30,
+      "image": "book57.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 58,
+      "title": "Sample Book 58",
+      "author": "Author B 68",
+      "price": 655,
+      "quantity": 46,
+      "image": "book58.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 59,
+      "title": "Sample Book 59",
+      "author": "Author B 58",
+      "price": 748,
+      "quantity": 75,
+      "image": "book59.jpg",
+      "category": "Science"
+    },
+    {
+      "book_id": 60,
+      "title": "Sample Book 60",
+      "author": "Author G 69",
+      "price": 659,
+      "quantity": 85,
+      "image": "book60.jpg",
+      "category": "Literature"
+    },
+    {
+      "book_id": 61,
+      "title": "Sample Book 61",
+      "author": "Author A 99",
+      "price": 703,
+      "quantity": 96,
+      "image": "book61.jpg",
+      "category": "History"
+    },
+    {
+      "book_id": 62,
+      "title": "Sample Book 62",
+      "author": "Author D 3",
+      "price": 709,
+      "quantity": 31,
+      "image": "book62.jpg",
+      "category": "Geography"
+    },
+    {
+      "book_id": 63,
+      "title": "Sample Book 63",
+      "author": "Author F 64",
+      "price": 762,
+      "quantity": 65,
+      "image": "book63.jpg",
+      "category": "Science"
+    }
+  ],
+  "users": [
+    {
+      "user_id": 1,
+      "full_name": "Test User",
+      "email": "test@example.com"
+    }
+  ],
+  "cart": [
+    {
+      "user_id": 1,
+      "book_id": 1,
+      "qty": 1
+    }
+  ]
+}
